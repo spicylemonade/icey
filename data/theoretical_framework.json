@@ -1,0 +1,60 @@
+{
+  "governing_equations": {
+    "disorder_parameter": {
+      "equation": "d\u03c8/dt = k_disorder(\u03c3, E)\u00b7(1 - \u03c8) - k_recryst(T)\u00b7\u03c8",
+      "variables": {
+        "\u03c8": "Disorder parameter (0=crystalline, 1=amorphous)",
+        "\u03c3": "Shear stress (Pa)",
+        "E": "Electric field (V/m)",
+        "T": "Temperature (K)"
+      },
+      "k_disorder": "k_d = A\u00b7[(\u03c3/\u03c3_c)\u00b2 + (E/E_c)\u00b2] for \u03c3>\u03c3_c or E>E_c",
+      "k_recryst": "k_r = \u03bd\u2080\u00b7exp(-E_recryst/k_B T)"
+    },
+    "friction_coefficient": {
+      "equation": "\u03bc(\u03c8) = \u03bc_crystal\u00b7(1 - \u03c8) + \u03bc_liquid\u00b7\u03c8",
+      "parameters": {
+        "\u03bc_crystal": "0.3-0.5 (crystalline ice)",
+        "\u03bc_liquid": "0.01-0.03 (amorphous/liquid-like)",
+        "\u03c8": "Time-dependent disorder parameter"
+      }
+    },
+    "stress_distribution": {
+      "shear_stress": "\u03c3 = \u03bc(\u03c8)\u00b7P where P is normal load",
+      "shear_rate": "\u03b3\u0307 = v/d where v is velocity, d is contact thickness"
+    }
+  },
+  "phase_diagram": {
+    "regions": [
+      {
+        "name": "Crystalline regime",
+        "conditions": "\u03b3\u0307 < \u03b3\u0307_crit AND E < E_crit",
+        "properties": "\u03c8 \u2192 0, \u03bc \u2248 \u03bc_crystal"
+      },
+      {
+        "name": "Transition regime",
+        "conditions": "\u03b3\u0307 \u2248 \u03b3\u0307_crit OR E \u2248 E_crit",
+        "properties": "0 < \u03c8 < 1, velocity-dependent friction"
+      },
+      {
+        "name": "Amorphous regime",
+        "conditions": "\u03b3\u0307 >> \u03b3\u0307_crit OR E >> E_crit",
+        "properties": "\u03c8 \u2192 1, \u03bc \u2248 \u03bc_liquid"
+      }
+    ]
+  },
+  "comparison_with_classical": {
+    "classical_QLL": {
+      "temperature_dependence": "Strong (exponential near T_m)",
+      "pressure_dependence": "Weak (minor shift in T_m)",
+      "velocity_dependence": "None (equilibrium)",
+      "layer_thickness": "0.01-1 nm near T_m, ~0 at T < T_m - 10K"
+    },
+    "amorphization_model": {
+      "temperature_dependence": "Weak (affects k_recryst only)",
+      "pressure_dependence": "Strong (affects shear stress)",
+      "velocity_dependence": "Strong (determines shear rate)",
+      "layer_thickness": "2-5 nm (nearly T-independent)"
+    }
+  }
+}

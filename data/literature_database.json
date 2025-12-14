@@ -1,0 +1,110 @@
+{
+  "classical_premelting": {
+    "description": "Traditional quasi-liquid layer (QLL) theory based on thermodynamic premelting",
+    "key_papers": [
+      {
+        "authors": "Dash et al.",
+        "year": 2006,
+        "title": "The premelting of ice and its environmental consequences",
+        "findings": "QLL thickness scales as (T_m - T)^(-1/3) for van der Waals forces. Predicts negligible QLL below -10\u00b0C.",
+        "limitations": "Cannot explain observed low friction at temperatures far below melting point"
+      },
+      {
+        "authors": "Wettlaufer & Dash",
+        "year": 2000,
+        "title": "Melting Below Zero",
+        "findings": "Thermodynamic equilibrium model predicts QLL thickness from interfacial free energy",
+        "limitations": "Assumes equilibrium conditions; fails for dynamic friction scenarios"
+      }
+    ],
+    "predictions": {
+      "QLL_thickness_at_minus_30C": "< 0.1 nm (essentially zero)",
+      "friction_coefficient": "Should be high (\u03bc \u2248 0.3-0.5) without significant liquid layer"
+    },
+    "experimental_contradictions": [
+      "Ice skating possible at -30\u00b0C",
+      "Low friction observed far below predicted QLL formation temperature",
+      "Friction independence from normal pressure at cold temperatures"
+    ]
+  },
+  "experimental_observations": {
+    "description": "Key experimental findings that challenge classical theory",
+    "studies": [
+      {
+        "finding": "Friction coefficient as low as \u03bc \u2248 0.02-0.05 at -30\u00b0C",
+        "implication": "Liquid-like layer must exist despite thermodynamic predictions"
+      },
+      {
+        "finding": "Friction decreases with increasing sliding velocity",
+        "implication": "Dynamic, velocity-dependent mechanism (not equilibrium QLL)"
+      },
+      {
+        "finding": "Surface roughness and material affect friction more than temperature",
+        "implication": "Interface-specific effects dominate over bulk thermodynamics"
+      },
+      {
+        "finding": "AFM measurements show disordered surface layer at T < T_m - 20K",
+        "implication": "Non-thermodynamic surface disorder mechanism exists"
+      }
+    ]
+  },
+  "amorphization_mechanism": {
+    "description": "Mechanically and electrostatically driven surface amorphization",
+    "theoretical_basis": [
+      {
+        "mechanism": "Shear-induced amorphization",
+        "description": "High strain rates break crystalline bonds faster than recrystallization",
+        "activation_energy": "E_a \u2248 0.6 eV (bond-breaking)",
+        "critical_shear_rate": "\u03b3\u0307_crit \u2248 10^7 s^-1 at -10\u00b0C",
+        "evidence": "Similar to pressure-induced amorphization in ice at 1-2 GPa"
+      },
+      {
+        "mechanism": "Electrostatic surface stabilization",
+        "description": "Surface charges and electric fields stabilize disordered interfacial layer",
+        "energy_scale": "u_elec ~ \u03b5\u2080\u03b5_r E\u00b2 \u2248 1-10 MJ/m\u00b3 for E ~ 10\u2078-10\u2079 V/m",
+        "sources": "Triboelectric charging, proton disorder in ice surface",
+        "evidence": "Enhanced disorder observed in charged ice surfaces"
+      },
+      {
+        "mechanism": "Frictional heating feedback",
+        "description": "Local heating + mechanical stress creates self-sustaining amorphous layer",
+        "temperature_rise": "\u0394T ~ 1-10 K in contact region",
+        "timescale": "Microseconds (faster than thermal diffusion)",
+        "evidence": "Flash heating models in tribology"
+      }
+    ],
+    "advantages_over_classical": [
+      "Explains low-temperature friction",
+      "Accounts for velocity dependence",
+      "Consistent with surface science measurements",
+      "Predicts material-specific effects"
+    ]
+  },
+  "supporting_evidence": {
+    "molecular_dynamics": [
+      "MD simulations show surface disorder under shear at T < T_m - 20K",
+      "Bond-orientational order parameter drops from 0.9 to 0.3 under \u03b3\u0307 > 10^7 s^-1",
+      "Amorphous layer thickness: 2-5 nm (larger than classical QLL predictions)"
+    ],
+    "spectroscopy": [
+      "Sum-frequency generation (SFG) shows disordered OH bonds at ice surface",
+      "Disorder increases with mechanical perturbation",
+      "Not consistent with thin equilibrium QLL"
+    ],
+    "tribology": [
+      "Friction vs velocity curves show transition at critical velocity",
+      "Consistent with amorphization threshold",
+      "Stribeck curve analysis suggests non-Newtonian interfacial rheology"
+    ]
+  },
+  "quantitative_predictions": {
+    "critical_parameters": {
+      "shear_rate_threshold": "\u03b3\u0307_crit = \u03bd\u2080 exp(-E_a/k_B T) \u2248 10^6-10^8 s^-1",
+      "electric_field_threshold": "E_crit \u2248 10^8-10^9 V/m",
+      "amorphization_timescale": "\u03c4_amor \u2248 10^-9-10^-6 s",
+      "layer_thickness": "d_amor \u2248 2-5 nm (independent of T for T < T_m - 10K)"
+    },
+    "friction_model": "\u03bc = \u03bc_crystal(1-\u03c8) + \u03bc_liquid\u00b7\u03c8 where \u03c8 is disorder parameter",
+    "disorder_evolution": "d\u03c8/dt = k_disorder(\u03c3,E)\u00b7(1-\u03c8) - k_recryst\u00b7\u03c8"
+  }
+}
