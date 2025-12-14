@@ -1,0 +1,38 @@
+{
+  "displacement_control": {
+    "cv_friction": 0.0,
+    "cv_disorder": 0.0,
+    "displacement_controlled": true
+  },
+  "critical_displacement": {
+    "exponent": 0.47578107082954213,
+    "exponent_error": 0.006139290553730096,
+    "r_squared": 0.9923990786177487,
+    "p_value": 2.1365453726720826e-50
+  },
+  "dipolar_effect": {
+    "mu_no_dipole": 0.01683,
+    "reduction_factor": 40.58229352347,
+    "decay_rate": 2.6689426624875335e-09,
+    "decay_error": null
+  },
+  "low_friction_regime": {
+    "fraction_low_friction_TP": 1.0,
+    "fraction_low_friction_VH": 1.0,
+    "temperature_range": [
+      -39.99999999999997,
+      0.0
+    ],
+    "hydrophobicity_range": [
+      0.0,
+      1.0
+    ]
+  },
+  "surface_effect": {
+    "mu_hydrophobic": 0.01,
+    "mu_hydrophilic": 0.01,
+    "reduction_percent": 0.0,
+    "t_statistic": 0.0,
+    "p_value": 1.0
+  }
+}
