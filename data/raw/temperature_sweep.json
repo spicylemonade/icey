@@ -1,0 +1,56 @@
+[
+  {
+    "temperature": 233.0,
+    "thickness_steady": 3.0000000000000005e-10,
+    "friction_steady": 0.4427825974293836,
+    "equilibrium_thickness": 3e-10
+  },
+  {
+    "temperature": 238.0,
+    "thickness_steady": 3.0000000000000005e-10,
+    "friction_steady": 0.4427825974293836,
+    "equilibrium_thickness": 3e-10
+  },
+  {
+    "temperature": 243.0,
+    "thickness_steady": 3.0000000000000005e-10,
+    "friction_steady": 0.4427825974293836,
+    "equilibrium_thickness": 3e-10
+  },
+  {
+    "temperature": 248.0,
+    "thickness_steady": 3.0000000000000005e-10,
+    "friction_steady": 0.4427825974293836,
+    "equilibrium_thickness": 3e-10
+  },
+  {
+    "temperature": 253.0,
+    "thickness_steady": 3.0000000000000005e-10,
+    "friction_steady": 0.4427825974293836,
+    "equilibrium_thickness": 3e-10
+  },
+  {
+    "temperature": 258.0,
+    "thickness_steady": 3.0000000000000005e-10,
+    "friction_steady": 0.4427825974293836,
+    "equilibrium_thickness": 3e-10
+  },
+  {
+    "temperature": 263.0,
+    "thickness_steady": 3.0000000000000005e-10,
+    "friction_steady": 0.4427825974293836,
+    "equilibrium_thickness": 3e-10
+  },
+  {
+    "temperature": 268.0,
+    "thickness_steady": 5.83362501458411e-10,
+    "friction_steady": 0.4144034340119157,
+    "equilibrium_thickness": 5.833625014584109e-10
+  },
+  {
+    "temperature": 273.0,
+    "thickness_steady": 2.1037868162698906e-08,
+    "friction_steady": 0.020000000000003463,
+    "equilibrium_thickness": 2.10378681626989e-08
+  }
+]

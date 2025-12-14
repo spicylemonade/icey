@@ -1,0 +1,67 @@
+[
+  {
+    "velocity": 0.0001,
+    "thickness_steady": 3.000000000000001e-10,
+    "friction_steady": 0.4427825974293835
+  },
+  {
+    "velocity": 0.00031622776601683794,
+    "thickness_steady": 3.000000000000001e-10,
+    "friction_steady": 0.4427825974293835
+  },
+  {
+    "velocity": 0.001,
+    "thickness_steady": 3.000000000000001e-10,
+    "friction_steady": 0.4427825974293835
+  },
+  {
+    "velocity": 0.0031622776601683794,
+    "thickness_steady": 3.000000000000001e-10,
+    "friction_steady": 0.4427825974293835
+  },
+  {
+    "velocity": 0.01,
+    "thickness_steady": 3.000000000000001e-10,
+    "friction_steady": 0.4427825974293835
+  },
+  {
+    "velocity": 0.03162277660168379,
+    "thickness_steady": 3.000000000000001e-10,
+    "friction_steady": 0.4427825974293835
+  },
+  {
+    "velocity": 0.1,
+    "thickness_steady": 3.000000000000001e-10,
+    "friction_steady": 0.4427825974293835
+  },
+  {
+    "velocity": 0.31622776601683794,
+    "thickness_steady": 3.000000000000001e-10,
+    "friction_steady": 0.4427825974293835
+  },
+  {
+    "velocity": 1.0,
+    "thickness_steady": 3.000000000000001e-10,
+    "friction_steady": 0.4427825974293835
+  },
+  {
+    "velocity": 3.1622776601683795,
+    "thickness_steady": 3.000000000000001e-10,
+    "friction_steady": 0.4427825974293835
+  },
+  {
+    "velocity": 10.0,
+    "thickness_steady": 3.000000000000001e-10,
+    "friction_steady": 0.4427825974293835
+  },
+  {
+    "velocity": 31.622776601683793,
+    "thickness_steady": 3.000000000000001e-10,
+    "friction_steady": 0.4427825974293835
+  },
+  {
+    "velocity": 100.0,
+    "thickness_steady": 3.000000000000001e-10,
+    "friction_steady": 0.4427825974293835
+  }
+]

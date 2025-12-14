@@ -1,0 +1,52 @@
+[
+  {
+    "pressure": 10000.0,
+    "thickness_steady": 3.0000000000000005e-10,
+    "friction_steady": 0.4427825974293836
+  },
+  {
+    "pressure": 21544.346900318822,
+    "thickness_steady": 3.0000000000000005e-10,
+    "friction_steady": 0.4427825974293836
+  },
+  {
+    "pressure": 46415.88833612782,
+    "thickness_steady": 3.0000000000000005e-10,
+    "friction_steady": 0.4427825974293836
+  },
+  {
+    "pressure": 100000.0,
+    "thickness_steady": 3.0000000000000005e-10,
+    "friction_steady": 0.4427825974293836
+  },
+  {
+    "pressure": 215443.46900318822,
+    "thickness_steady": 3.0000000000000005e-10,
+    "friction_steady": 0.4427825974293836
+  },
+  {
+    "pressure": 464158.8833612772,
+    "thickness_steady": 3.0000000000000005e-10,
+    "friction_steady": 0.4427825974293836
+  },
+  {
+    "pressure": 1000000.0,
+    "thickness_steady": 3.0000000000000005e-10,
+    "friction_steady": 0.4427825974293836
+  },
+  {
+    "pressure": 2154434.6900318824,
+    "thickness_steady": 3.0000000000000005e-10,
+    "friction_steady": 0.4427825974293836
+  },
+  {
+    "pressure": 4641588.833612773,
+    "thickness_steady": 3.0000000000000005e-10,
+    "friction_steady": 0.4427825974293836
+  },
+  {
+    "pressure": 10000000.0,
+    "thickness_steady": 3.0000000000000005e-10,
+    "friction_steady": 0.4427825974293836
+  }
+]

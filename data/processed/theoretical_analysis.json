@@ -1,0 +1,168 @@
+{
+  "premelting_analysis": [
+    {
+      "temperature_C": -40,
+      "temperature_K": 233.14999999999998,
+      "premelting_thickness_nm": 2.2072961492500283
+    },
+    {
+      "temperature_C": -30,
+      "temperature_K": 243.14999999999998,
+      "premelting_thickness_nm": 2.9430615323333704
+    },
+    {
+      "temperature_C": -20,
+      "temperature_K": 253.14999999999998,
+      "premelting_thickness_nm": 4.4145922985000565
+    },
+    {
+      "temperature_C": -10,
+      "temperature_K": 263.15,
+      "premelting_thickness_nm": 8.829184597000113
+    },
+    {
+      "temperature_C": -5,
+      "temperature_K": 268.15,
+      "premelting_thickness_nm": 17.658369194000226
+    },
+    {
+      "temperature_C": -2,
+      "temperature_K": 271.15,
+      "premelting_thickness_nm": 44.14592298500056
+    },
+    {
+      "temperature_C": -1,
+      "temperature_K": 272.15,
+      "premelting_thickness_nm": 88.29184597000112
+    }
+  ],
+  "pressure_melting_analysis": [
+    {
+      "pressure_MPa": 0.01,
+      "melting_point_depression_C": 0.00074
+    },
+    {
+      "pressure_MPa": 0.1,
+      "melting_point_depression_C": 0.0074
+    },
+    {
+      "pressure_MPa": 0.5,
+      "melting_point_depression_C": 0.037
+    },
+    {
+      "pressure_MPa": 1.0,
+      "melting_point_depression_C": 0.074
+    },
+    {
+      "pressure_MPa": 5.0,
+      "melting_point_depression_C": 0.37
+    },
+    {
+      "pressure_MPa": 10.0,
+      "melting_point_depression_C": 0.74
+    }
+  ],
+  "shear_rate_analysis": [
+    {
+      "velocity_ms": 0.001,
+      "thickness_nm": 1.0,
+      "shear_rate": 1000000.0,
+      "deborah_number": 0.001
+    },
+    {
+      "velocity_ms": 0.001,
+      "thickness_nm": 5.0,
+      "shear_rate": 200000.0,
+      "deborah_number": 0.0002
+    },
+    {
+      "velocity_ms": 0.001,
+      "thickness_nm": 10.0,
+      "shear_rate": 100000.0,
+      "deborah_number": 0.0001
+    },
+    {
+      "velocity_ms": 0.01,
+      "thickness_nm": 1.0,
+      "shear_rate": 10000000.0,
+      "deborah_number": 0.01
+    },
+    {
+      "velocity_ms": 0.01,
+      "thickness_nm": 5.0,
+      "shear_rate": 2000000.0,
+      "deborah_number": 0.002
+    },
+    {
+      "velocity_ms": 0.01,
+      "thickness_nm": 10.0,
+      "shear_rate": 1000000.0,
+      "deborah_number": 0.001
+    },
+    {
+      "velocity_ms": 0.1,
+      "thickness_nm": 1.0,
+      "shear_rate": 100000000.0,
+      "deborah_number": 0.1
+    },
+    {
+      "velocity_ms": 0.1,
+      "thickness_nm": 5.0,
+      "shear_rate": 20000000.0,
+      "deborah_number": 0.02
+    },
+    {
+      "velocity_ms": 0.1,
+      "thickness_nm": 10.0,
+      "shear_rate": 10000000.0,
+      "deborah_number": 0.01
+    },
+    {
+      "velocity_ms": 1.0,
+      "thickness_nm": 1.0,
+      "shear_rate": 999999999.9999999,
+      "deborah_number": 0.9999999999999999
+    },
+    {
+      "velocity_ms": 1.0,
+      "thickness_nm": 5.0,
+      "shear_rate": 200000000.0,
+      "deborah_number": 0.2
+    },
+    {
+      "velocity_ms": 1.0,
+      "thickness_nm": 10.0,
+      "shear_rate": 100000000.0,
+      "deborah_number": 0.1
+    },
+    {
+      "velocity_ms": 10.0,
+      "thickness_nm": 1.0,
+      "shear_rate": 10000000000.0,
+      "deborah_number": 10.0
+    },
+    {
+      "velocity_ms": 10.0,
+      "thickness_nm": 5.0,
+      "shear_rate": 2000000000.0,
+      "deborah_number": 2.0
+    },
+    {
+      "velocity_ms": 10.0,
+      "thickness_nm": 10.0,
+      "shear_rate": 1000000000.0,
+      "deborah_number": 1.0
+    }
+  ],
+  "energy_balance": {
+    "friction_heating_W_m2": 10000.0,
+    "heat_dissipation_W_m2": 22000.0,
+    "temperature_rise_C": -0.6543075245365322
+  },
+  "dimensionless_groups": {
+    "peclet_number": 869.5652173913044,
+    "reynolds_number": 0.0027932960893854754,
+    "capillary_number": 0.02452054794520548,
+    "hersey_number": 3.5799999999999996
+  }
+}
